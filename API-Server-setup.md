@@ -1,4 +1,4 @@
-** Automatic installation
+Automatic installation
 ======================
 
 Check out the installation video: [https://youtu.be/GXV1KwFa15w](https://youtu.be/GXV1KwFa15w) Installation via cPanel: [https://youtu.be/C3BH8AaJ2u4](https://youtu.be/C3BH8AaJ2u4)
@@ -25,7 +25,7 @@ bashCopy code
 
     `Note for nginx users: Directories within the storage (storage/framework/views, storage/logs) and the bootstrap/cache directories should be writable by your web server, or the application will not run.`
 
-** Admin panel
+Admin panel
 -----------
 
 To access the admin panel, add /admin after your website address. For example, if your website address is "[www.example.com](http://www.example.com)", then your admin panel is located at "[www.example.com/admin](http://www.example.com/admin)".
