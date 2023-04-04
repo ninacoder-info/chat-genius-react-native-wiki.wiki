@@ -1,4 +1,4 @@
-### Setting up Google AdMob[#](https://docs.page/invertase/react-native-google-mobile-ads#setting-up-google-admob)
+### Setting up Google AdMob
 
 Before you are able to display ads to your users, you must have a [Google AdMob account](https://apps.admob.com/). Under the "Apps" menu item, create or choose an existing Android/iOS app. Each app platform exposes a unique account ID which needs to be added to the project.
 
