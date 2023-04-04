@@ -14,8 +14,6 @@ Extract the zip to a folder in your computer.
 
 Next, navigate to the project directory and install the app's dependencies:
 
-bashCopy code
-
 `cd chatgeinus npm install`
 
 ### 3\. Run the app
@@ -24,13 +22,9 @@ Finally, you can run the app on your device by running the following command:
 
 #### Android
 
-arduinoCopy code
-
 `react-native run-android`
 
 #### iOS
-
-arduinoCopy code
 
 `react-native run-ios`
 
