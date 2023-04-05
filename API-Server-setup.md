@@ -1,6 +1,8 @@
 Automatic installation
 ======================
 
+*   Because all apps now require a secure connection, it is necessary to install your API on a real domain or subdomain that has SSL enabled.
+
 Check out the installation video: [https://youtu.be/GXV1KwFa15w](https://youtu.be/GXV1KwFa15w) Installation via cPanel: [https://youtu.be/C3BH8AaJ2u4](https://youtu.be/C3BH8AaJ2u4)
 
 Follow the steps below to install the script:
