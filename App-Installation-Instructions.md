@@ -5,6 +5,7 @@ Before you start, make sure you have installed the following software on your co
 
 *   [Node.js](https://nodejs.org/) (version 10.0 or later)
 *   [React Native CLI](https://reactnative.dev/docs/environment-setup) (follow the instructions for your operating system)
+*   For iOS, CocoaPods  is required, please follow instruction if you didn't install it yet [https://guides.cocoapods.org/using/getting-started.html](https://guides.cocoapods.org/using/getting-started.html)
 
 ### 1\. Download the patch from codecanyon
 
@@ -25,8 +26,13 @@ Finally, you can run the app on your device by running the following command:
 `react-native run-android`
 
 #### iOS
+Install pod (make sure you installed cocapod
 
-`react-native run-ios`
+`cd ios & pod install`
+
+Then
+
+`cd .. & react-native run-ios`
 
 Make sure you have a physical device connected or a simulator set up before running the above commands.
 
